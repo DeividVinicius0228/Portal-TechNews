@@ -1,0 +1,129 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Newsletter - TechNews</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- CABEÇALHO -->
+    <header>
+        <h2>TechNews</h2>
+
+        <nav>
+            <a href="index.html">Início</a>
+            <a href="contato.html">Assinar Newsletter</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- CRONOGRAMA -->
+        <section class="cronograma">
+
+            <h2>Cronograma de Publicações</h2>
+
+            <div class="tabela-container">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>Dia</th>
+                            <th>Assunto</th>
+                            <th>Horário</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>Segunda-feira</td>
+                            <td>Novidades em Tecnologia</td>
+                            <td>09:00</td>
+                        </tr>
+
+                        <tr>
+                            <td>Quarta-feira</td>
+                            <td>Inteligência Artificial</td>
+                            <td>14:00</td>
+                        </tr>
+
+                        <tr>
+                            <td>Sexta-feira</td>
+                            <td>Desenvolvimento Web</td>
+                            <td>18:00</td>
+                        </tr>
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+        <!-- FORMULÁRIO -->
+        <section class="formulario">
+
+            <h2>Receba Novidades por E-mail</h2>
+
+            <p>
+                Cadastre-se gratuitamente para receber
+                as principais notícias de tecnologia.
+            </p>
+
+            <form action="#" method="get">
+
+                <label for="nome">Nome:</label>
+
+                <input
+                    type="text"
+                    id="nome"
+                    name="nome"
+                    placeholder="Digite seu nome"
+                    required
+                >
+
+                <label for="email">E-mail:</label>
+
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="Digite seu e-mail"
+                    required
+                >
+
+                <label for="idade">Idade:</label>
+
+                <input
+                    type="number"
+                    id="idade"
+                    name="idade"
+                    placeholder="Digite sua idade"
+                    min="1"
+                    required
+                >
+
+                <button type="submit">
+                    Enviar Cadastro
+                </button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer>
+        <p>
+            © 2026 TechNews - Todos os direitos reservados
+        </p>
+    </footer>
+
+</body>
+</html>
